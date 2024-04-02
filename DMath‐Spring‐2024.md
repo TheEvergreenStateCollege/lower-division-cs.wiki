@@ -53,8 +53,8 @@ Including all tracks of Computer Science Foundations.
 
 Recurrence Relations, Induction, Iterative Algorithms
 
-* [2024-04-02 Tuesday Morning TBD]()
-* [2024-04-04 Thursday Morning TBD]()
+* [2024-04-02 Tuesday Morning](https://github.com/TheEvergreenStateCollege/lower-division-cs/wiki/DMath%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9002)
+* [2024-04-04 Thursday Morning]()
 
 zyBooks Chapter 60
 
