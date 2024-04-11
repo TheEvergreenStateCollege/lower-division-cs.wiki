@@ -11,8 +11,6 @@
 ### Teaching Staff
   * Instructor: Paul Pham
     * Lab I, 1002
-  * TA: Riley Bell
-    * Office Hours: Fri 11:00 - 1:00pm  in 2617 and Discord
   * Tutoring at QuaSR in Library:
     * TBD
 
@@ -62,8 +60,8 @@ zyBooks Chapter 60
 
 Recursive Algorithms and Time Complexity
 
-* [2024-04-09 Tuesday Morning TBD]()
-* [2024-04-11 Thursday Morning TBD]()
+* [2024-04-09 Tuesday Morning](https://github.com/TheEvergreenStateCollege/lower-division-cs/wiki/DMath%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9009)
+* [2024-04-11 Thursday Morning](https://github.com/TheEvergreenStateCollege/lower-division-cs/wiki/DMath%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9011)
 
 zyBooks Chapter 60
 
