@@ -69,8 +69,8 @@ zyBooks Chapter 60
 
 Intro to Number Theory, Properties of Integers
 
-* [2024-04-16 Tuesday Morning TBD]()
-* [2024-04-18 Thursday Morning TBD]()
+* [2024-04-16 Tuesday Morning]()
+* [2024-04-18 Thursday Morning](https://github.com/TheEvergreenStateCollege/lower-division-cs/wiki/DMath%E2%80%9024sp%E2%80%902024%E2%80%9004%E2%80%9018)
 
 ### Week 4
 
