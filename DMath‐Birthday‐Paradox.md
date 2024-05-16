@@ -97,3 +97,13 @@ Do not sort them by month, just add to the end as a bulleted list. Type both mon
 * November 23rd
 * December 4th
 * December 12th
+* January 23rd
+* January 24th
+* April 12th
+* April 30th
+* May 24th
+* July 12th
+* August 5th
+* August 1st
+* August 17th
+* December 3rd
