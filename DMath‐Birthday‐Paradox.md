@@ -25,6 +25,8 @@ Add your number to the end of this bulleted list.
 * 30
 * 12
 * 21
+* 17
+* 24
 
 ## Add Birthdays to the List Here
 
