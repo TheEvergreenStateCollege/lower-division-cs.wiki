@@ -20,7 +20,7 @@ Everyone is free to refresh this page as we are entering.
 
 Add your number to the end of this bulleted list.
 
-* 
+* 17
 
 ## Add Birthdays to the List Here
 
@@ -57,3 +57,20 @@ Do not sort them by month, just add to the end as a bulleted list. Type both mon
 * 11/10
 * 12/12
 * 4/10 
+* Jan 8th
+* Jan 24th 
+* Feb 15th
+* Mar 6th
+* May 13th 
+* May 17th
+* May 30th
+* May 30th
+* Jun 20th
+* Jul 16th
+* Aug 19th
+* Sep 19th
+* Sep 24th
+* Oct 6th
+* Nov 29th
+* Dec 16th
+* Dec 25th
