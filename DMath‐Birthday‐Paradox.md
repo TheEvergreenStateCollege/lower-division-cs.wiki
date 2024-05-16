@@ -1,0 +1,40 @@
+# Discrete Math II, Spring 2024
+Birthday Paradox
+
+## Activity Steps
+
+0. Wait until half-time break. You cannot take a break until you've entered your birthday results!
+1. If you have birthday results (either a paper document or PDF), [submit them to the Canvas assignment](https://canvas.evergreen.edu/courses/6252/assignments/119739).
+2. Raise hands (including on Zoom) if you are able to click the blue "Edit" button on this wiki page (don't click it yet though). Keep them up.
+3.
+  a. If you didn't raise your hand, give / send your birthday results, if you have them, to some who raised their hand.
+  b. If you raised your hand, put it down if you receive birthday results from a classmate.
+4. We'll go around the room and take turns. Each person who raised their hand will
+  a. Refresh this wiki page
+  b. click the blue "Edit" button
+  c. Add their birthdays to this list.
+
+Everyone is free to refresh this page as we are entering.
+
+## Add Number of People Asked Until Match
+
+Add your number to the end of this bulleted list.
+
+* 
+
+## Add Birthdays to the List Here
+
+Do not sort them by month, just add to the end as a bulleted list. Type both month and day.
+
+* Jan 24th
+* Apr 15th
+* May 30th
+* July 20th
+* August 19th
+* September 19th
+* September 24th
+* October 6th
+* November 29th
+* December 16th
+* December 25th
+
