@@ -22,6 +22,8 @@ Add your number to the end of this bulleted list.
 
 * 17
 * 11
+* 30
+* 12
 
 ## Add Birthdays to the List Here
 
@@ -109,3 +111,45 @@ Do not sort them by month, just add to the end as a bulleted list. Type both mon
 * August 17th
 * December 3rd
 * May 16th
+* Jan 24th
+* Feb 14th
+* Feb 18th
+* Feb 25th
+* Feb 27th
+* Mar 24th
+* Apr 7th
+* Apr 13th
+* Apr 15th
+* Apr 18th
+* Apr 20th
+* May 5th
+* May 29th
+* May 30th
+* Jun 8th
+* Jul 20th
+* Jul 29th
+* Aug 18th
+* Aug 19th
+* Aug 30th
+* Sep 19th
+* Sep 24th
+* Oct 6th
+* Oct 10th
+* Nov 29th
+* Nov 29th
+* Dec 7th
+* Dec 11th
+* Dec 16th
+* Dec 25th
+* 01/04 
+* 4/15 
+* 5/30 
+* 6/12 
+* 8/18 
+* 8/19 
+* 8/30 
+* 9/24 
+* 10/6 
+* 11/24 
+* 12/3 
+* 12/16
